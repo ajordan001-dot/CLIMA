@@ -1,0 +1,92 @@
+:root {
+  --cielo-oscuro: #1565a8;
+  --cielo: #2f86c9;
+  --cielo-claro: #8cc8ee;
+  --texto: #16324a;
+}
+
+/* Fondo degradado azul cielo */
+body {
+  background: linear-gradient(180deg, var(--cielo-oscuro), var(--cielo) 45%, var(--cielo-claro));
+  background-attachment: fixed;
+  color: var(--texto);
+}
+
+/* Barra de búsqueda redondeada */
+.search-group {
+  border-radius: 50px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.search-input {
+  border: 0;
+  padding-left: 1.5rem;
+}
+
+.search-btn {
+  background: var(--cielo-oscuro);
+  border: 0;
+}
+
+/* Tarjeta del clima actual */
+.current-card {
+  border-radius: 24px;
+}
+
+.temp-main {
+  font-size: 4.5rem;
+  color: var(--cielo-oscuro);
+}
+
+.weather-icon-main {
+  font-size: 4.5rem;
+}
+
+.metric-btn {
+  border-radius: 50px;
+  padding: 0.5rem 1.25rem;
+}
+
+/* Tarjetas del pronóstico */
+.forecast-card {
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(10, 50, 90, 0.2);
+}
+
+.forecast-icon {
+  font-size: 2.5rem;
+}
+
+/* Celular */
+@media (max-width: 575.98px) {
+  .temp-main,
+  .weather-icon-main {
+    font-size: 3.2rem;
+  }
+
+  .forecast-icon {
+    font-size: 2rem;
+  }
+
+  .search-input {
+    padding-left: 1rem;
+    font-size: 1rem;
+  }
+}
+
+/* Tableta */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .temp-main,
+  .weather-icon-main {
+    font-size: 4rem;
+  }
+}
+
+/* Computadora */
+@media (min-width: 992px) {
+  .forecast-card:hover {
+    background: #eaf5fd;
+  }
+}
